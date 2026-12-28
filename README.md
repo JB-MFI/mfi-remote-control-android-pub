@@ -15,7 +15,7 @@ Contrôlez un téléphone Android depuis un PC Windows, sur le même réseau loc
 
 **Branchez le téléphone au PC, cliquez sur le bouton, c'est installé.** La page règle aussi les autorisations. Il faut Chrome ou Edge sur le PC, et Android 10 ou plus récent sur le téléphone.
 
-Sans câble, ouvrez [la même page](https://jb-mfi.github.io/mfi-remote-control-android-pub/) sur le téléphone pour télécharger l'application. Le partage d'écran devra alors être accepté à chaque connexion.
+Le câble est nécessaire : Android (Google Play Protect) bloque les applications de contrôle à distance téléchargées directement sur le téléphone.
 
 ## Installer sur le PC
 

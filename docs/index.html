@@ -19,8 +19,14 @@
 <main>
   <h1>Installer l'application sur un téléphone</h1>
 
+  <section class="carte telephone">
+    <h2>Ouvrez cette page sur un PC</h2>
+    <p>L'installation se fait depuis un PC, avec un câble USB. Dans Chrome ou Edge, ouvrez :</p>
+    <p class="adresse">https://jb-mfi.github.io/mfi-remote-control-android-pub/</p>
+    <p class="note">Android bloque les applications de contrôle à distance téléchargées directement sur le téléphone.</p>
+  </section>
   <section class="carte cable">
-    <h2>Avec un câble USB <span class="pilule">Conseillé</span></h2>
+    <h2>Avec un câble USB</h2>
     <p>Tout se règle en une fois. Le partage d'écran ne sera pas redemandé à chaque connexion.</p>
     <ol>
       <li>Sur le téléphone, activez le <b>débogage USB</b>.
@@ -47,24 +53,8 @@
         <li>Débranchez le câble et désactivez le débogage USB.</li>
       </ol>
     </div>
+    <p class="note">Le câble est nécessaire : Android bloque les applications de contrôle à distance téléchargées directement sur le téléphone.</p>
     <p class="note">Rien n'est effacé sur le téléphone. S'il contient déjà l'application, elle est mise à jour et garde ses réglages.</p>
-  </section>
-
-  <section class="carte sans-cable">
-    <h2>Sans câble</h2>
-    <div class="colonnes">
-      <div>
-        <p class="scanner">Scannez ce code avec l'appareil photo du téléphone, puis téléchargez l'application.</p>
-        <a class="bouton telecharger" href="MFI-Remote-Control.apk" download>Télécharger l'application</a>
-        <ol>
-          <li>Ouvrez le fichier téléchargé. Si Android le demande, autorisez le navigateur à installer des applications.</li>
-          <li>Dans l'application, choisissez le mot de passe, autorisez le contrôle à distance, puis activez l'accès.</li>
-          <li>Si Android affiche « paramètre restreint », ouvrez la fiche de l'application dans les Paramètres, puis le menu ⋮ et « Autoriser les paramètres restreints ».</li>
-        </ol>
-        <p class="note">Avec cette méthode, il faut accepter le partage d'écran sur le téléphone à chaque connexion.</p>
-      </div>
-      <img class="code" src="code.svg" alt="Code à scanner pour ouvrir cette page sur le téléphone" width="190" height="190">
-    </div>
   </section>
 
   <section class="carte pc">
