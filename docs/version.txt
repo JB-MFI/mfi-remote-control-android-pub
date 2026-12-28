@@ -1,7 +1,7 @@
-version=1.1.2
+version=1.1.3
 console.fichier=MFI-Remote-Control.exe
-console.taille=69911477
-console.sha256=79b6c7d72f5322dadf5da8d0e2f51c60eaf42b2524a0055ca9afd09bb86cb231
+console.taille=69914138
+console.sha256=0bfca8f1e1382e5fbc32569cb97d2012596191b9097965065d7f43b24b07233a
 android.fichier=MFI-Remote-Control.apk
-android.taille=2266430
-android.sha256=d036cfaaa7d00d88166b51eac54494157bfb7a065149606e1783acaeccf62f96
+android.taille=2270434
+android.sha256=cee82ddfdb5e598365c0145fc72c2756c32b8846321d1d28beae47cdcfdc20d1

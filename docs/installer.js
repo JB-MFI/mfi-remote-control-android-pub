@@ -104,7 +104,7 @@ if ($('installer')) {
   if (navigator.usb) $('installer').addEventListener('click', install);
   else if (!phone) {
     $('installer').disabled = true;
-    say('Ce navigateur ne sait pas parler au téléphone. Ouvrez cette page avec Google Chrome ou Microsoft Edge, sur un PC.');
+    say('Ce navigateur ne permet pas la liaison USB. Ouvrez cette page avec Google Chrome ou Microsoft Edge, sur un PC.');
     $('etat').className = 'etat erreur';
   }
 }

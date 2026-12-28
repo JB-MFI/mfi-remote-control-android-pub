@@ -12,15 +12,18 @@
 
 ## Installer sur un téléphone
 
-**Branchez le téléphone au PC, cliquez sur le bouton, c'est installé.** La page règle aussi les autorisations. Il faut Chrome ou Edge sur le PC, et Android 10 ou plus récent sur le téléphone.
+**Branchez le téléphone au PC, cliquez sur le bouton, c'est installé.** La page règle aussi les autorisations. Il faut **Chrome ou Edge** sur le PC (Firefox ne permet pas la liaison USB), et Android 10 ou plus récent sur le téléphone.
 
 Le câble est nécessaire : Android (Google Play Protect) bloque les applications de contrôle à distance téléchargées directement sur le téléphone.
 
 ## Installer sur le PC
 
-1. Téléchargez [**MFI-Remote-Control.exe**](https://github.com/JB-MFI/mfi-remote-control-android-pub/releases/latest/download/MFI-Remote-Control.exe) et ouvrez-le (Windows 10 ou 11, 64 bits).
-2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même ». Le programme n'a pas de certificat éditeur.
-3. Répondez **Oui** pour l'installer. Il s'ajoute au menu Démarrer. Aucun droit d'administrateur n'est nécessaire.
+1. Téléchargez [**MFI-Remote-Control.exe**](https://github.com/JB-MFI/mfi-remote-control-android-pub/releases/latest/download/MFI-Remote-Control.exe) (Windows 10 ou 11, 64 bits).
+2. Si Edge affiche « Vérifiez que vous faites confiance à MFI-Remote-Control.exe », cliquez sur la flèche à côté de « Supprimer », puis sur « Conserver quand même ».
+3. Ouvrez le fichier. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+4. Répondez **Oui** pour l'installer. Il s'ajoute au menu Démarrer. Aucun droit d'administrateur n'est nécessaire.
+
+Ces deux messages sont normaux : le programme n'a pas de certificat éditeur et il est encore peu téléchargé. Ne continuez que si le fichier vient de cette page.
 
 ## Mises à jour
 
