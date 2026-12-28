@@ -1,7 +1,6 @@
-# MFI Remote Control
-
-Contrôlez un téléphone Android depuis un PC Windows, sur le même réseau local.
-
+<p align="center">
+  <a href="https://mfi.corsica/"><img src="docs/bandeau.png" alt="MFI Remote Control : contrôlez un téléphone Android depuis un PC Windows, sur le même réseau local" width="900"></a>
+</p>
 <p align="center">
   <a href="https://jb-mfi.github.io/mfi-remote-control-android-pub/"><img src="docs/bouton-installer.svg" alt="Installer sur un téléphone" width="420"></a>
 </p>
