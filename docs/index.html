@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Installer MFI Remote Control</title>
+<meta name="description" content="Installez MFI Remote Control sur un téléphone Android, depuis le navigateur.">
+<link rel="icon" href="icone.ico">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="installer.js"></script>
+</head>
+<body>
+<header>
+  <img src="logo-mfi.png" alt="MFI, Sécurité, Infrastructure, IT" width="138" height="60">
+  <span>Remote Control</span>
+</header>
+
+<main>
+  <h1>Installer l'application sur un téléphone</h1>
+
+  <section class="carte cable">
+    <h2>Avec un câble USB <span class="pilule">Conseillé</span></h2>
+    <p>Tout se règle en une fois. Le partage d'écran ne sera pas redemandé à chaque connexion.</p>
+    <ol>
+      <li>Sur le téléphone, activez le <b>débogage USB</b>.
+        <details>
+          <summary>Comment faire ?</summary>
+          <p>Ouvrez Paramètres, À propos du téléphone, Informations sur le logiciel, puis touchez 7 fois « Numéro de version ». Revenez aux Paramètres, ouvrez « Options pour les développeurs » et activez « Débogage USB ». Le chemin peut changer selon la marque.</p>
+          <p>Sur un Samsung, si l'option est grisée, désactivez d'abord Paramètres, Sécurité et confidentialité, « Blocage auto ».</p>
+        </details>
+      </li>
+      <li>Branchez le téléphone à ce PC et déverrouillez-le.</li>
+      <li>Cliquez sur le bouton, choisissez le téléphone dans la liste, puis « Connexion ».</li>
+    </ol>
+    <button id="installer" class="bouton" type="button">Installer sur le téléphone</button>
+    <div id="etat" class="etat" role="status" hidden>
+      <p id="etat-texte"></p>
+      <progress id="barre" max="1" value="0" hidden></progress>
+    </div>
+    <div id="suite" hidden>
+      <h3>Pour finir, sur le téléphone</h3>
+      <ol>
+        <li>Choisissez le mot de passe.</li>
+        <li>Touchez « Autoriser le contrôle à distance » et activez MFI Remote Control.</li>
+        <li>Touchez « Activer l'accès ».</li>
+        <li>Débranchez le câble et désactivez le débogage USB.</li>
+      </ol>
+    </div>
+    <p class="note">Rien n'est effacé sur le téléphone. S'il contient déjà l'application, elle est mise à jour et garde ses réglages.</p>
+  </section>
+
+  <section class="carte sans-cable">
+    <h2>Sans câble</h2>
+    <div class="colonnes">
+      <div>
+        <p class="scanner">Scannez ce code avec l'appareil photo du téléphone, puis téléchargez l'application.</p>
+        <a class="bouton telecharger" href="MFI-Remote-Control.apk" download>Télécharger l'application</a>
+        <ol>
+          <li>Ouvrez le fichier téléchargé. Si Android le demande, autorisez le navigateur à installer des applications.</li>
+          <li>Dans l'application, choisissez le mot de passe, autorisez le contrôle à distance, puis activez l'accès.</li>
+          <li>Si Android affiche « paramètre restreint », ouvrez la fiche de l'application dans les Paramètres, puis le menu ⋮ et « Autoriser les paramètres restreints ».</li>
+        </ol>
+        <p class="note">Avec cette méthode, il faut accepter le partage d'écran sur le téléphone à chaque connexion.</p>
+      </div>
+      <img class="code" src="code.svg" alt="Code à scanner pour ouvrir cette page sur le téléphone" width="190" height="190">
+    </div>
+  </section>
+
+  <section class="carte pc">
+    <h2>Et sur le PC ?</h2>
+    <p>La console se télécharge en un seul fichier. Ouvrez-le et répondez Oui pour l'installer.</p>
+    <p class="liens">
+      <a href="https://github.com/JB-MFI/mfi-remote-control-android-pub/releases/latest/download/MFI-Remote-Control.exe">Télécharger la console PC</a>
+      <a href="https://github.com/JB-MFI/mfi-remote-control-android-pub/releases/latest/download/Guide-MFI-Remote-Control.pdf">Guide d'utilisation</a>
+    </p>
+  </section>
+</main>
+
+<footer>Version 1.1.2 · Le téléphone et le PC doivent être sur le même réseau local.</footer>
+</body>
+</html>
