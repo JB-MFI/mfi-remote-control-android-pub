@@ -1,7 +1,7 @@
 import { Adb, AdbError, FILTER } from './adb.js';
 
 const APP = 'corsica.mfi.remotecontrol';
-const FILE = 'MFI-Remote-Control.apk';
+const FILE = 'MFI-ARC.apk';
 const $ = id => document.getElementById(id);
 
 /** Commande dont l'échec interrompt l'installation. */
@@ -46,6 +46,8 @@ export async function prepare(adb, apk, say) {
   await must(adb, `dumpsys deviceidle whitelist +${APP}`);
   if (!(await must(adb, `appops get --user 0 ${APP} PROJECT_MEDIA`)).includes('allow'))
     throw new AdbError('command', 'L\'autorisation de partage d\'écran n\'a pas été enregistrée.');
+  // Nombre de notifications sur l'onglet du PC : facultatif, un refus ne bloque pas l'installation.
+  await adb.run(`cmd notification allow_listener ${APP}/${APP}.NotificationCounter 0`);
   await must(adb, `am start --user 0 -n ${APP}/.MainActivity`);
 }
 

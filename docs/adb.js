@@ -31,7 +31,7 @@ export async function publicKey(jwk) {
   write(n, 8);
   write((1n << 4096n) % n, 264);
   view.setUint32(520, 65537, true);
-  return btoa(String.fromCharCode(...bytes)) + ' MFI-Remote-Control@navigateur';
+  return btoa(String.fromCharCode(...bytes)) + ' MFI-ARC@navigateur';
 }
 
 export class Adb {
