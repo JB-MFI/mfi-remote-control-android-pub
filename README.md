@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mfi.corsica/"><img src="docs/bandeau.svg" alt="MFI ARC : contrôle à distance pour Android, depuis un PC Windows du même réseau local" width="100%"></a>
+  <a href="https://jb-mfi.github.io/mfi-remote-control-android-pub/"><img src="docs/bandeau.svg" alt="MFI ARC : contrôle à distance pour Android, depuis un PC Windows du même réseau local" width="100%"></a>
 </p>
 <p align="center">
   <a href="https://jb-mfi.github.io/mfi-remote-control-android-pub/"><img src="docs/bouton-installer.svg" alt="Installer sur un téléphone" width="270"></a>
