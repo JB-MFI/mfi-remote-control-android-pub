@@ -1,7 +1,7 @@
-version=1.3.0
+version=1.3.1
 console.fichier=MFI-ARC.exe
-console.taille=69931287
-console.sha256=b2e994dbe9e7a7634f1871cecd8cf7522ed3bad00532f2e13f180524b9385712
+console.taille=69931358
+console.sha256=abdcb8a3e3d0dfe6fc1108799bdfac7238ba4bd0b1ed20936271163866b82b78
 android.fichier=MFI-ARC.apk
-android.taille=2298486
-android.sha256=f5e07ee9f6b2ccaa46c80714d795920a4ac944baaee762f871744ffa1e8900aa
+android.taille=2305338
+android.sha256=9703e4870ac312afffb6a730de43c0f18f4a1712e10e62ff225733324835f7dc
